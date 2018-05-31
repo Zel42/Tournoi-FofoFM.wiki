@@ -1,1 +1,1 @@
-Welcome to the Tournoi-FofoFM wiki!
+Voici la liste des inscrits et surtout leurs équipes.
