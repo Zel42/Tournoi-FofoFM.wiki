@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/banni%C3%A8re.JPG)
+![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/Banni%C3%A8re.jpg)
