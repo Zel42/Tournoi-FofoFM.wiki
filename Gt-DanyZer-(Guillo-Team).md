@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/GT%20DannyZer1.png)
