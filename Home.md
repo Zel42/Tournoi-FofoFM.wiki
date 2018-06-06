@@ -1,3 +1,6 @@
 ![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/Banni%C3%A8re.jpg)
 
-https://challonge.com/fr/69dnv8jr
+
+**Règlement :** https://drive.google.com/file/d/13zPS25kJkeW3R8ngNDlOwaHsamMJVYMI/view
+
+*Tableau du tournoi :** https://challonge.com/fr/69dnv8jr
