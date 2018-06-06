@@ -1,4 +1,4 @@
-**Interdiction de mettre Rivaul en attaquant**
+**Interdiction de mettre Rivaul en milieu**
 
 **Misugi seulement défenseur et ne peut PAS remplacer Jito**
 
