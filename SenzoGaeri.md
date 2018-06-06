@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/SenzoGaeri.jpg)
+![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/Senzo.jpg)
