@@ -2,4 +2,4 @@
 
 **Interdiction de mettre Diaz en milieu**
 
-![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/lopezizou.jpg)
+![](https://raw.githubusercontent.com/Zel42/Tournoi-FofoFM/master/lop2.jpg)
